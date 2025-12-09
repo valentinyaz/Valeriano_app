@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "383513768904",
+    "project_id": "valeriano-app",
+    "storage_bucket": "valeriano-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:383513768904:android:99589c52a68fddb13ec6fd",
+        "android_client_info": {
+          "package_name": "com.example.proyecto_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJD2UsyA8l7GhOzUVO3A9kocipjy_963o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:383513768904:android:6aff5b6f291beb323ec6fd",
+        "android_client_info": {
+          "package_name": "com.example.valeriano_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJD2UsyA8l7GhOzUVO3A9kocipjy_963o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,46 @@
+name: valeriano_app
+description: "App para tarea Flutter + Firebase"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+
+  # Firebase (lo que necesitamos)
+  firebase_core: ^3.4.0
+  firebase_auth: ^5.1.2
+  cloud_firestore: ^5.6.12
+  intl: ^0.19.0
+  table_calendar: ^3.0.9
+  shared_preferences: ^2.2.2
+
+  rive: ^0.13.20
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/abeja.riv
+    - assets/chava.riv
+    - assets/gatito.riv
+    - assets/manchita.riv
+    - assets/mapache.riv
+    - assets/minijuegoConejos.riv
+    - assets/minijuegomanos.riv
+    - assets/minijuegosapo.riv
+    - assets/pianominijuego.riv
+    - assets/manchita2.riv
+    - assets/bee-baby.riv
